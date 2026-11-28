@@ -1,5 +1,44 @@
 [
   {
+    "id": "c3bedd0acd1293bb028584342159999b",
+    "title": "The Gen-Z guide to getting started with vibe coding",
+    "slug": "the-genz-guide-to-getting-started-with-vibe-coding",
+    "date": "2026-11-28T03:00:00Z",
+    "description": "A Gen-Z guide to getting started with vibe coding, covering how beginners can use AI coding tools to build apps without deep programming skills.",
+    "category": "AI Tools",
+    "source": "https://www.thedailystar.net/news/technology/news/the-gen-z-guide-getting-started-vibe-coding-4326181",
+    "tags": [
+      "thedailystar.net",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "d54f3d906d40c91e894e10fa0620921a",
+    "title": "Show HN: Poly \u2013 One CLI and PURL syntax across 26 language package managers",
+    "slug": "show-hn-poly--one-cli-and-purl-syntax-across-26-language-package-managers",
+    "date": "2026-11-27T19:27:25Z",
+    "description": "Blazing-fast, zero-overhead polyglot monorepo build system and task runner with remote cloud caching, graph parallelism, and automated dependency hashing. - RitualDev-Lab/poly",
+    "category": "Dev News",
+    "source": "https://github.com/RitualDev-Lab/poly",
+    "tags": [
+      "github.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "8509a093bc320c59cae40a6c4eda10c7",
+    "title": "Show HN: Machine-load \u2013 see which AI coding session is slowing your Mac",
+    "slug": "show-hn-machineload--see-which-ai-coding-session-is-slowing-your-mac",
+    "date": "2026-11-27T19:24:30Z",
+    "description": "Session-first view of your Mac's load inside Claude Code: see which AI session, project and Docker container is using your machine. Unofficial, macOS only. - Stak-Technologies/machine-load",
+    "category": "AI Tools",
+    "source": "https://github.com/Stak-Technologies/machine-load",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "4556ac9d36158c186d4434252eb933cc",
     "title": "Mixing bay leaves with baking soda: what it\u2019s for and why it\u2019s recommended",
     "slug": "mixing-bay-leaves-with-baking-soda-what-its-for-and-why-its-recommended",
