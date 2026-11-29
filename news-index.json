@@ -1,5 +1,44 @@
 [
   {
+    "id": "be86a7c84ded3bd7e2ad7b9b020630f8",
+    "title": "\u2018This Is Wild,\u2019 \u2018Coach Is Unserious and His Players Know It\u2019 \u2014 Fans React As Steelers Stars Reveal Mike McCarthy Said Little at Halftime vs. Broncos",
+    "slug": "this-is-wild-coach-is-unserious-and-his-players-know-it--fans-react-as-steelers-",
+    "date": "2026-11-28T05:58:38Z",
+    "description": "The fallout from Aaron Rodgers\u2019 departure continues to follow the Pittsburgh Steelers, and head coach Mike McCarthy is now facing more questions about his leadership. After Pittsburgh\u2019s 27-5 win against the Denver Broncos on Black Friday, Jalen Ramsey and Cam\u2026",
+    "category": "Frontend",
+    "source": "https://www.profootballnetwork.com/fans-react-steelers-mike-mccarthy-halftime-silence-broncos/",
+    "tags": [
+      "profootballnetwork.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "df2f59724d07a4ab334edc73352c084b",
+    "title": "Spitting in the Face of Glaude",
+    "slug": "spitting-in-the-face-of-glaude",
+    "date": "2026-11-28T05:47:01Z",
+    "description": "I felt something earlier this week, sitting in a presentation I?d wanted to attend from someone I?d wanted to hear from, when I looked up and saw every one of?",
+    "category": "Dev News",
+    "source": "https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude",
+    "tags": [
+      "tracingwoodgrains.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "86b38d8ef0859f348c52c350d1bde580",
+    "title": "From localStorage to Supabase Without Breaking the Guest UX",
+    "slug": "from-localstorage-to-supabase-without-breaking-the-guest-ux",
+    "date": "2026-11-28T05:47:01Z",
+    "description": "Building persistent favorites in Next.js with Supabase Auth, Row Level Security, guest-to-account migration, and optimistic updates.",
+    "category": "Frontend",
+    "source": "https://nextpulse.substack.com/p/from-localstorage-to-supabase-without",
+    "tags": [
+      "nextpulse.substack.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "c3bedd0acd1293bb028584342159999b",
     "title": "The Gen-Z guide to getting started with vibe coding",
     "slug": "the-genz-guide-to-getting-started-with-vibe-coding",
