@@ -1,5 +1,44 @@
 [
   {
+    "id": "e45a3b6dc2bf2ec7fa5222c8526f74ee",
+    "title": "AWS launches Project C2 to catch software bugs that AI models miss",
+    "slug": "aws-launches-project-c2-to-catch-software-bugs-that-ai-models-miss",
+    "date": "2026-12-01T11:02:59Z",
+    "description": "AWS has unveiled Project C2 at re:Invent, pairing language models with mathematical proofs to catch rare software bugs that AI coding tools miss.",
+    "category": "AI Tools",
+    "source": "https://thenextweb.com/news/aws-project-c2-ai-bug-finder",
+    "tags": [
+      "thenextweb.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "e299ee864c28d8a124b38e1c1b2a7683",
+    "title": "ONEstore Unveils AI-Powered Game Launch Plugin",
+    "slug": "onestore-unveils-aipowered-game-launch-plugin",
+    "date": "2026-12-01T06:13:59Z",
+    "description": "ONEstore announced on December 1 that it has unveiled the ONEstore plugin, enabling developers to prepare games for launch directly from within AI coding tools.",
+    "category": "AI Tools",
+    "source": "https://www.invenglobal.com/articles/29312/onestore-unveils-ai-powered-game-launch-plugin",
+    "tags": [
+      "invenglobal.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "31b3211467ad0cf6e11047602ae445bd",
+    "title": "\u201cWe Will Miss You\u201d \u2013 Padres Wives Emotionally React as Adrian Morejon and Wife Melany Bid Farewell to San Diego",
+    "slug": "we-will-miss-you--padres-wives-emotionally-react-as-adrian-morejon-and-wife-mela",
+    "date": "2026-12-01T00:39:22Z",
+    "description": "Padres wives and girlfriends shared emotional messages on Sunday as Adrian Morejon and his wife, Melany, prepared to leave San Diego following the pitcher\u2019s move to the Toronto Blue Jays. The All-Star reliever and his wife posted a heartfelt farewell message \u2026",
+    "category": "Frontend",
+    "source": "https://collegefootballnetwork.com/baseball/padres-wives-react-adrian-morejon-wife-melany-bid-farewell-san-diego/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "05b601bde8f6671ffcc035e4fa6151f2",
     "title": "Indian vibe coding startup Rocket to shut down on December 31 after funding plans collapse: What happened?",
     "slug": "indian-vibe-coding-startup-rocket-to-shut-down-on-december-31-after-funding-plan",
