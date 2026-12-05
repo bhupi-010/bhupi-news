@@ -1,5 +1,44 @@
 [
   {
+    "id": "c33066fe7ee0467f327e073b11b28a5b",
+    "title": "Show HN: KanuniLabs PivotGrid,Processing 1M Rows in Browser",
+    "slug": "show-hn-kanunilabs-pivotgridprocessing-1m-rows-in-browser",
+    "date": "2026-12-04T06:38:38Z",
+    "description": "Hi, we have been working on long time KanuniLabs Pivotgrid/Pivot Table for Javascript and React.Since the calculations are performed in the background by a seperate web worker, you can run it smoothly in your browser even with 1 million rows without putting a\u2026",
+    "category": "Frontend",
+    "source": "https://github.com/kanunilabsdev/support",
+    "tags": [
+      "github.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "168880fc1fb5253d7ba1f840296475d9",
+    "title": "What to do with a dying hummingbird?",
+    "slug": "what-to-do-with-a-dying-hummingbird",
+    "date": "2026-12-04T06:11:41Z",
+    "description": "What to Do With a Dying Hummingbird? Knowing what to do with a dying hummingbird is crucial for providing comfort and potentially saving its life. Assess the situation carefully and offer warmth, hydration, and a safe environment while seeking expert advice i\u2026",
+    "category": "Dev News",
+    "source": "https://www.lifesciencesworld.com/what-to-do-with-a-dying-hummingbird/",
+    "tags": [
+      "lifesciencesworld.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "ae7d674384ce6860defc1576ba69230e",
+    "title": "European ministers, central bankers and business leaders at newmoney, K.M. from Chania to the Gulf, the chiefs\u2019 terms of office, moving house at Ellinikon ///",
+    "slug": "european-ministers-central-bankers-and-business-leaders-at-newmoney-km-from-chan",
+    "date": "2026-12-04T06:03:42Z",
+    "description": "Hello. Today I\u2019ll leave behind, for a while, the domestic misery surrounding \u2018TECHANology\u2019 and go to the Athens Economy Forum we are organising at the Hotel Grande Bretagne on the future of Europe. The subject is plainly of interest because the forum is takin\u2026",
+    "category": "AI Tools",
+    "source": "https://en.protothema.gr/2026/12/04/european-ministers-central-bankers-and-business-leaders-at-newmoney-k-m-from-chania-to-the-gulf-the-chiefs-terms-of-office-moving-house-at-ellinikon/",
+    "tags": [
+      "en.protothema.gr",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "7bafb585ec9d035b539b8dd62c973ea4",
     "title": "Dad Orders 72-Ounce Ribeye at Texas Roadhouse for His Birthday \u2014 Then Mom\u2019s Video of Their Daughter 'Bullying' Him Backfires: 'My Mistake'",
     "slug": "dad-orders-72ounce-ribeye-at-texas-roadhouse-for-his-birthday--then-moms-video-o",
