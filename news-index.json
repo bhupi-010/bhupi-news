@@ -1,5 +1,44 @@
 [
   {
+    "id": "d2f718791bf89779bf2e073d0ebf8285",
+    "title": "Standard Chartered Cuts Bitcoin\u2019s 2030 Target in Half to $250K",
+    "slug": "standard-chartered-cuts-bitcoins-2030-target-in-half-to-250k",
+    "date": "2026-12-04T19:51:37Z",
+    "description": "Standard Chartered cut its BTC price prediction for 2030 to $250K as AI and quantum concerns grow, lowering the recovery it expects from Bitcoin.\nThe post Standard Chartered Cuts Bitcoin\u2019s 2030 Target in Half to $250K appeared first on Bitcoin Foundation.",
+    "category": "AI Tools",
+    "source": "https://bitcoinfoundation.org/news/analysis/standard-chartered-cuts-bitcoins-2030-target-in-half-to-250k/",
+    "tags": [
+      "bitcoinfoundation.org",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "30adee1813d421e5c23ab80b5c66068b",
+    "title": "Show HN: GhostNote \u2013 secure anonymous feedback messages",
+    "slug": "show-hn-ghostnote--secure-anonymous-feedback-messages",
+    "date": "2026-12-04T19:40:20Z",
+    "description": "you can create and share links where people can submit anonymous messages, its build on cloudflare and you can also ask a telegram bot to give you a new link, and you can share that link somewhere, then the bot will send you anonymous messages that people sub\u2026",
+    "category": "Dev News",
+    "source": "https://ghostnote.labwork.workers.dev/",
+    "tags": [
+      "ghostnote.labwork.workers.dev",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "8b7ecd257f12d823636b34b59e55a16e",
+    "title": "\u201cShedeur Sanders Is Auditioning For The Career Backup Job\u201d: Former NFL DT Delivers Blunt Take On Browns QB",
+    "slug": "shedeur-sanders-is-auditioning-for-the-career-backup-job-former-nfl-dt-delivers-",
+    "date": "2026-12-04T19:33:26Z",
+    "description": "Shedeur Sanders finally has an opportunity to establish himself as the Cleveland Browns\u2019 starting quarterback, but not everyone believes he can become the franchise\u2019s long-term answer. Sanders is expected to take over after Deshaun Watson suffered a season-en\u2026",
+    "category": "Dev News",
+    "source": "https://collegefootballnetwork.com/nfl/former-nfl-dt-delivers-blunt-take-on-browns-qb/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "c33066fe7ee0467f327e073b11b28a5b",
     "title": "Show HN: KanuniLabs PivotGrid,Processing 1M Rows in Browser",
     "slug": "show-hn-kanunilabs-pivotgridprocessing-1m-rows-in-browser",
