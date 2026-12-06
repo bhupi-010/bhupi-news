@@ -1,5 +1,44 @@
 [
   {
+    "id": "d7ab34955614a8054bf5fbfc9441ccfb",
+    "title": "disksage added to PyPI",
+    "slug": "disksage-added-to-pypi",
+    "date": "2026-12-05T19:57:03Z",
+    "description": "Developer disk cleaner for macOS that explains every folder it finds and never deletes your files without asking",
+    "category": "AI Tools",
+    "source": "https://pypi.org/project/disksage/",
+    "tags": [
+      "pypi.org",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "df63175b8d4e9fa6eacc3035c58ffddd",
+    "title": "\u201cOhio State Buckeyes Leadership Should be Ashamed\u201d: Veteran Broadcaster Rips Ryan Day\u2019s Program for Bowl Game Opt-Out",
+    "slug": "ohio-state-buckeyes-leadership-should-be-ashamed-veteran-broadcaster-rips-ryan-d",
+    "date": "2026-12-05T19:40:46Z",
+    "description": "Ryan Day and the Ohio State Buckeyes have taken the controversial decision to withdraw from bowl consideration, following their falling out of contention for the College Football Playoff. The decision ends the possibility of them taking a spot against Alabama\u2026",
+    "category": "AI Tools",
+    "source": "https://collegefootballnetwork.com/veteran-broadcaster-rips-ryan-days-program-for-bowl-game-opt-out/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "25b5fcbfa089ac5426ff1046bbef8f4b",
+    "title": "Two 12-year-old boys drown in Vesu lake",
+    "slug": "two-12yearold-boys-drown-in-vesu-lake",
+    "date": "2026-12-05T19:23:55Z",
+    "description": "Two 12-year-old boys, Krunal and Rishabh, drowned while swimming in Vesu lake near Surat\u2019s new ISKCON temple; police are probing the incident.",
+    "category": "Dev News",
+    "source": "https://timesofindia.indiatimes.com/city/surat/two-12-year-old-boys-drown-in-vesu-lake/articleshow/136488971.cms",
+    "tags": [
+      "timesofindia.indiatimes.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "0567b5b7a82756c71bcc16c8bd2d4075",
     "title": "Do lone coyotes howl?",
     "slug": "do-lone-coyotes-howl",
