@@ -1,5 +1,44 @@
 [
   {
+    "id": "d217f829d94edb169b34ae054304a82e",
+    "title": "What is the lateral line of a largemouth bass?",
+    "slug": "what-is-the-lateral-line-of-a-largemouth-bass",
+    "date": "2026-12-06T06:51:36Z",
+    "description": "What is the Lateral Line of a Largemouth Bass? Unveiling Nature\u2019s Sensory Marvel The lateral line of a largemouth bass is a fascinating sensory system running along the fish\u2019s sides, allowing it to detect vibrations and pressure changes in the water, giving t\u2026",
+    "category": "Dev News",
+    "source": "https://www.lifesciencesworld.com/what-is-the-lateral-line-of-a-largemouth-bass/",
+    "tags": [
+      "lifesciencesworld.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "ec12657470e263f3060166fce0e5c3ad",
+    "title": "Scootch \u2014 Design QA inspector for agent-built React apps",
+    "slug": "scootch--design-qa-inspector-for-agentbuilt-react-apps",
+    "date": "2026-12-06T05:47:02Z",
+    "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your AI agent for faster design feedback.",
+    "category": "Frontend",
+    "source": "https://scootch.dev/",
+    "tags": [
+      "scootch.dev",
+      "frontend"
+    ]
+  },
+  {
+    "id": "3abf6c2ec1fb847d414e2e4b48022113",
+    "title": "GitHub - shadcn/laravel-starter-kits: Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK. \u00b7 GitHub",
+    "slug": "github--shadcnlaravelstarterkits-starter-kits-for-laravel-php-laravel-rust-and-l",
+    "date": "2026-12-06T05:47:02Z",
+    "description": "Starter Kits for Laravel PHP, Laravel Rust and Laravel Go. Available for React, Vue and Svelte. Build using UI SDK. - shadcn/laravel-starter-kits",
+    "category": "Frontend",
+    "source": "https://github.com/shadcn/laravel-starter-kits",
+    "tags": [
+      "github.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "d7ab34955614a8054bf5fbfc9441ccfb",
     "title": "disksage added to PyPI",
     "slug": "disksage-added-to-pypi",
