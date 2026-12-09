@@ -1,5 +1,44 @@
 [
   {
+    "id": "05d1f1c800300284c2e329cb647cfb13",
+    "title": "Live: Woolworths and Australia Post react to major cyber attacks",
+    "slug": "live-woolworths-and-australia-post-react-to-major-cyber-attacks",
+    "date": "2026-12-08T20:09:04Z",
+    "description": "Woolworths is dealing with the fallout from its second cyber attack in days, which forced the suspension of online shopping services, while Australia Post faces questions over a separate data breach affecting five million customers. Follow our live business b\u2026",
+    "category": "Frontend",
+    "source": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420",
+    "tags": [
+      "abc.net.au",
+      "frontend"
+    ]
+  },
+  {
+    "id": "47c71d8d0333febfa0414a0c98915f3d",
+    "title": "Phasmophobia Launches 42 Edgefield Road Rework, Customizations and More",
+    "slug": "phasmophobia-launches-42-edgefield-road-rework-customizations-and-more",
+    "date": "2026-12-08T20:00:00Z",
+    "description": "Over the last six years, Phasmophobia has grown into an experience shared by millions of Ghost Hunters around the world. At Kinetic Games, we\u2019ve always wanted it to be a game that brings people together; whether that\u2019s working out the Ghost type, sharing the \u2026",
+    "category": "Dev News",
+    "source": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
+    "tags": [
+      "news.xbox.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "35e03f70ae37eb72d8d8a3a1c0184d49",
+    "title": "'Baffled' retail investors react to the sudden collapse of Tesla-SpaceX merger talks",
+    "slug": "baffled-retail-investors-react-to-the-sudden-collapse-of-teslaspacex-merger-talk",
+    "date": "2026-12-08T19:59:45Z",
+    "description": "The collapse of merger talks between Tesla and SpaceX surprised both retail and institutional investors, though there's hope a deal could still happen.",
+    "category": "Frontend",
+    "source": "https://www.businessinsider.com/shareholders-baffled-by-the-collapse-of-tesla-spacex-merger-2026-12",
+    "tags": [
+      "businessinsider.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "3264d90f05803e94cdce91d923df169d",
     "title": "Show HN: Notes \u2013 a local-first Notion alternative in one small Go binary",
     "slug": "show-hn-notes--a-localfirst-notion-alternative-in-one-small-go-binary",
