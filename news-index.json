@@ -1,5 +1,44 @@
 [
   {
+    "id": "2f0c70426d181cc64985ff4f03630fcb",
+    "title": "New Survey Uncovers an \"Aloneware\" Crisis: Isolated AI Development Threatens Enterprise Stability and Adds Maintenance Costs",
+    "slug": "new-survey-uncovers-an-aloneware-crisis-isolated-ai-development-threatens-enterp",
+    "date": "2026-12-09T23:05:27Z",
+    "description": "Eighty-four percent of Australian and New Zealand AI decision-makers and IT leaders surveyed say standalone coding tools speed up development but create more work downstream",
+    "category": "AI Tools",
+    "source": "https://itwire.com/guest-articles/guest-research/new-survey-uncovers-an-aloneware-crisis-isolated-ai-development-threatens-enterprise-stability-and-adds-maintenance-costs",
+    "tags": [
+      "itwire.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "83d0bd6d9f7d88467fa187509536b743",
+    "title": "Google letting AI Ultra users access Gemini 4 in other coding agents",
+    "slug": "google-letting-ai-ultra-users-access-gemini-4-in-other-coding-agents",
+    "date": "2026-12-09T22:56:19Z",
+    "description": "Google announced a pilot to let AI Ultra subscribers \u201cuse their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents.\u201d",
+    "category": "AI Tools",
+    "source": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+    "tags": [
+      "9to5google.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "9fd9af6e41e18cdd61e810106f9c6552",
+    "title": "Report: App Store could see nearly 3 million new apps in 2027",
+    "slug": "report-app-store-could-see-nearly-3-million-new-apps-in-2027",
+    "date": "2026-12-09T21:52:43Z",
+    "description": "Sensor Tower forecasts that AI coding tools will drive an unprecedented boom in mobile app releases in 2027. Here are the details.",
+    "category": "AI Tools",
+    "source": "https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027/",
+    "tags": [
+      "9to5mac.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "05d1f1c800300284c2e329cb647cfb13",
     "title": "Live: Woolworths and Australia Post react to major cyber attacks",
     "slug": "live-woolworths-and-australia-post-react-to-major-cyber-attacks",
