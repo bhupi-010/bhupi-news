@@ -1,5 +1,44 @@
 [
   {
+    "id": "ad2b6a1baae9dc31a6cdf208c705c60a",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "slug": "palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss",
+    "date": "2026-12-10T13:00:00Z",
+    "description": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "category": "AI Tools",
+    "source": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "tags": [
+      "techcrunch.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "26b3eaef7c641194131ee74d29e446fb",
+    "title": "Show HN: FolioWiki \u2013 LLM wiki in Git with real-time editing and MCP for agents",
+    "slug": "show-hn-foliowiki--llm-wiki-in-git-with-realtime-editing-and-mcp-for-agents",
+    "date": "2026-12-10T08:43:11Z",
+    "description": "Hi HN, I'm Sergii, a YC Startup School 2018 alum, now building AI startups. For five years our team kept its knowledge in Confluence, but when we started using coding agents, we realized it's really outdated for an agentic team. So I built Folio.Folio is an a\u2026",
+    "category": "AI Tools",
+    "source": "https://github.com/evergreen-it-dev/folio",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "448c212ae36fc15cbd5c2e4aab850862",
+    "title": "Jose Mourinho talks Konsa, Mbappe, Vinicius, Bernardo after Arsenal 2-4 Real Madrid",
+    "slug": "jose-mourinho-talks-konsa-mbappe-vinicius-bernardo-after-arsenal-24-real-madrid",
+    "date": "2026-12-10T08:17:00Z",
+    "description": "Real Madrid put in a performance to be remembered for ages as they visited London to face Arsenal in their sixth League Phase game of the UEFA Champions League. The Merengues got the better of the Gun...",
+    "category": "Dev News",
+    "source": "https://siempremadrid.com/jose-mourinho-talks-konsa-mbappe-vinicius-bernardo-after-arsenal-2-4-real-madrid/",
+    "tags": [
+      "siempremadrid.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "2f0c70426d181cc64985ff4f03630fcb",
     "title": "New Survey Uncovers an \"Aloneware\" Crisis: Isolated AI Development Threatens Enterprise Stability and Adds Maintenance Costs",
     "slug": "new-survey-uncovers-an-aloneware-crisis-isolated-ai-development-threatens-enterp",
