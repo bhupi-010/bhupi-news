@@ -1,5 +1,44 @@
 [
   {
+    "id": "73988a4cfa064e79154b27e8d592b84d",
+    "title": "Detecting unreported random number generation in scientific papers",
+    "slug": "detecting-unreported-random-number-generation-in-scientific-papers",
+    "date": "2026-12-11T21:40:53Z",
+    "description": "The Metascience Observatory\u2019s latest work on the cutting edge of forensic metascience",
+    "category": "Dev News",
+    "source": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "tags": [
+      "moreisdifferent.blog",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "ef539597ae33b3729423ae48f1726525",
+    "title": "nalk-slides added to PyPI",
+    "slug": "nalkslides-added-to-pypi",
+    "date": "2026-12-11T21:11:12Z",
+    "description": "Lecture slides in Typst (Touying): web decks with a Reveal.js viewer and live reload, printable PDFs, course sites (a plugin of nalk)",
+    "category": "Dev News",
+    "source": "https://pypi.org/project/nalk-slides/",
+    "tags": [
+      "pypi.org",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "bd9628b8b6aa4212b0bd13492acf9317",
+    "title": "Fable Is Bringing Back One of Xbox\u2019s Most Beloved RPGs, And Its Approach to Player Choice Could Be What Makes It Special",
+    "slug": "fable-is-bringing-back-one-of-xboxs-most-beloved-rpgs-and-its-approach-to-player",
+    "date": "2026-12-11T21:00:00Z",
+    "description": "Image courtesy of Playground Games and Xbox Game Studios\n\nThere was a time when playing a good-hearted hero in Fable meant watching a halo appear above your head. Give in to your darker impulses, however, and those angelic qualities could disappear as horns b\u2026",
+    "category": "Dev News",
+    "source": "https://comicbook.com/gaming/feature/fable-is-bringing-back-one-of-xboxs-most-beloved-rpgs-and-its-approach-to-player-choice-could-be-what-makes-it-special/",
+    "tags": [
+      "comicbook.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "8dc4f15787e82e81e7f0755e4864bd79",
     "title": "episodai added to PyPI",
     "slug": "episodai-added-to-pypi",
