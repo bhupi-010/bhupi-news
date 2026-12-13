@@ -1,5 +1,44 @@
 [
   {
+    "id": "85e9d98ef426dca6e6a29ebe82809e1c",
+    "title": "'The easy money is gone': Two AI app builders shut down in two weeks as labs sell coding tools",
+    "slug": "the-easy-money-is-gone-two-ai-app-builders-shut-down-in-two-weeks-as-labs-sell-c",
+    "date": "2026-12-12T12:59:00Z",
+    "description": "Anything and Rocket.new both sold vibe coding. Now OpenAI and Anthropic sell coding agents for $100 to $200 a month, and one investor says thin wrappers go first.",
+    "category": "AI Tools",
+    "source": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/",
+    "tags": [
+      "fortune.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "fa8dea5339ee690c2cf5d28408932d97",
+    "title": "Show HN: PlainReplay \u2013 session replay that lists what broke on your site",
+    "slug": "show-hn-plainreplay--session-replay-that-lists-what-broke-on-your-site",
+    "date": "2026-12-12T12:15:08Z",
+    "description": "Article URL: https://www.plainreplay.com/\nComments URL: https://news.ycombinator.com/item?id=50864963\nPoints: 1\n# Comments: 0",
+    "category": "AI Tools",
+    "source": "https://www.plainreplay.com/",
+    "tags": [
+      "plainreplay.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "76f7116a3d8e2f2cc30f9e6e01fc8a30",
+    "title": "Andoni Iraola orders Liverpool to channel Champions League frustration into 'new momentum' against high-flying Leeds United",
+    "slug": "andoni-iraola-orders-liverpool-to-channel-champions-league-frustration-into-new-",
+    "date": "2026-12-12T12:13:11Z",
+    "description": "Andoni Iraola has called on his Liverpool squad to transform their current biting disappointment into a driving force for their Premier League encounter with Leeds United. The Reds boss believes his side must react immediately to a difficult week that saw the\u2026",
+    "category": "Frontend",
+    "source": "https://www.goal.com/en-us/news/andoni-iraola-liverpool-champions-league-leeds-united/bltda9b49c2cbd9362c",
+    "tags": [
+      "goal.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "73988a4cfa064e79154b27e8d592b84d",
     "title": "Detecting unreported random number generation in scientific papers",
     "slug": "detecting-unreported-random-number-generation-in-scientific-papers",
