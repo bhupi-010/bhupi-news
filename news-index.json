@@ -1,5 +1,44 @@
 [
   {
+    "id": "07f196dba92ee1513cff970f0ccb0dc3",
+    "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
+    "slug": "xcode-273-adds-github-copilot-support-expands-agentic-coding-tools-and-skills-mo",
+    "date": "2026-12-14T21:02:11Z",
+    "description": "Apple released Xcode 27.3 today with multiple new features, chief among them an expansion of its built-in coding assistant to support GitHub Copilot.",
+    "category": "Dev News",
+    "source": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
+    "tags": [
+      "9to5mac.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "f1ecd7400854aa9b7b009224f2a13e6c",
+    "title": "AI-generated pipelines can pass a demo and still put production data at risk",
+    "slug": "aigenerated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+    "date": "2026-12-14T15:43:05Z",
+    "description": "AI coding tools helped one engineer build a production data platform in two weeks. But making it reliable required idempotent pipelines, data contracts, rigorous testing and observability.",
+    "category": "AI Tools",
+    "source": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+    "tags": [
+      "venturebeat.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "70decbb33f45580864fce5786b5edd4c",
+    "title": "Montana coal company threatens legal action over cleanup costs",
+    "slug": "montana-coal-company-threatens-legal-action-over-cleanup-costs",
+    "date": "2026-12-14T09:45:00Z",
+    "description": "The state wants to improve its guidelines for cleaning up retired mines. One of its largest coal companies is balking.",
+    "category": "Dev News",
+    "source": "https://grist.org/energy/montana-coal-company-threatens-legal-action-over-cleanup-costs/",
+    "tags": [
+      "grist.org",
+      "dev-news"
+    ]
+  },
+  {
     "id": "af56d006dd8746aa0f07e00ea077556d",
     "title": "\u201cHe\u2019s Working His Way Down\u201d, \u201cFall Off Needs to Be Studied\u201d: CFB Fans React as Brian Kelly Returns to Coaching With Western Michigan",
     "slug": "hes-working-his-way-down-fall-off-needs-to-be-studied-cfb-fans-react-as-brian-ke",
