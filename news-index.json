@@ -1,5 +1,44 @@
 [
   {
+    "id": "4b8dbf88f487b6501a4d676c0429b961",
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "slug": "fujifilm-issues-warning-as-vibecoded-firmware-goes-viral",
+    "date": "2026-12-15T11:30:59Z",
+    "description": "Custom camera firmware has exploded in popularity with the advent of AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
+    "category": "AI Tools",
+    "source": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "tags": [
+      "theverge.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "8f75bf452285119b16ba74b16f155452",
+    "title": "'Ramayana' OTT version to be just 7 mins longer; fans react",
+    "slug": "ramayana-ott-version-to-be-just-7-mins-longer-fans-react",
+    "date": "2026-12-15T05:27:20Z",
+    "description": "Ramayana: Part One will premiere on December 17, with its extended edition running seven minutes longer. The platform lists the film at three hours and 22 minutes, compared with its theatrical runtime. Viewers will rent the film through transactional video-on\u2026",
+    "category": "Frontend",
+    "source": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-ott-debut-ranbir-kapoor-and-yash-starrers-extended-version-to-be-just-7-minutes-longer-than-theatrical-cut-fans-react/articleshow/136747253.cms",
+    "tags": [
+      "timesofindia.indiatimes.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "512cf7892987761859a9c9ae091f09be",
+    "title": "\u2018Impossible To Be This Tone-Deaf,\u2019 \u2018Insane\u2019 \u2014 NBA World in Disbelief As Michael Porter Jr. Says He Wishes He \u2018Sabotaged\u2019 Nets Ahead of Pelicans Trade",
+    "slug": "impossible-to-be-this-tonedeaf-insane--nba-world-in-disbelief-as-michael-porter-",
+    "date": "2026-12-15T04:59:43Z",
+    "description": "Michael Porter Jr. didn\u2019t hold back when reflecting on his final game with the Brooklyn Nets.",
+    "category": "Dev News",
+    "source": "https://www.profootballnetwork.com/nba/michael-porter-jr-nets-sabotage-remark/",
+    "tags": [
+      "profootballnetwork.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "07f196dba92ee1513cff970f0ccb0dc3",
     "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
     "slug": "xcode-273-adds-github-copilot-support-expands-agentic-coding-tools-and-skills-mo",
