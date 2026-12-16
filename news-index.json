@@ -1,5 +1,44 @@
 [
   {
+    "id": "45f45ca31edb6bc54422455b507fdf6b",
+    "title": "Mamdani\u2019s \u2018tax the rich\u2019 scheme: Letters to the Editor \u2014 Dec. 16, 2026",
+    "slug": "mamdanis-tax-the-rich-scheme-letters-to-the-editor--dec-16-2026",
+    "date": "2026-12-15T23:32:00Z",
+    "description": "NY Post readers discuss Mayor Mamdani pitching his plan to \u201ctax the rich\u201d at his Brooklyn Kings Theatre rally.",
+    "category": "Dev News",
+    "source": "https://nypost.com/2026/12/15/opinion/mamdanis-tax-the-rich-scheme-letters/",
+    "tags": [
+      "nypost.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "6c7e5b95bbf842b04090a97fa7532b99",
+    "title": "wra1th-pc added to PyPI",
+    "slug": "wra1thpc-added-to-pypi",
+    "date": "2026-12-15T23:28:04Z",
+    "description": "See what happened on a Windows PC, and keep the things you do every day one command away.",
+    "category": "Dev News",
+    "source": "https://pypi.org/project/wra1th-pc/",
+    "tags": [
+      "pypi.org",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "968ae0e7c7d3f299b1efafb839daa8a8",
+    "title": "\u201cIs Carlos Alcaraz Serious?\u201d \u2013 Fans Question Spaniard After Decision To Return To Barcelona In 2027 Schedule Update",
+    "slug": "is-carlos-alcaraz-serious--fans-question-spaniard-after-decision-to-return-to-ba",
+    "date": "2026-12-15T23:23:54Z",
+    "description": "Tennis fans have questioned Carlos Alcaraz\u2019s decision to compete at the 2027 Barcelona Open. It\u2019s worth noting that earlier this year, it was in Barcelona that Alcaraz suffered a serious wrist injury that kept him out of action for more than four months.",
+    "category": "Dev News",
+    "source": "https://collegefootballnetwork.com/tennis/carlos-alcaraz-fans-question-decision-to-return-to-barcelona-despite-suffering-major-2026-injury/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "685a36700245b649596e7388d2f2fa7a",
     "title": "Show HN: Static PR gate for Stripe and Postgres billing migrations",
     "slug": "show-hn-static-pr-gate-for-stripe-and-postgres-billing-migrations",
