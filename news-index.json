@@ -1,5 +1,44 @@
 [
   {
+    "id": "685a36700245b649596e7388d2f2fa7a",
+    "title": "Show HN: Static PR gate for Stripe and Postgres billing migrations",
+    "slug": "show-hn-static-pr-gate-for-stripe-and-postgres-billing-migrations",
+    "date": "2026-12-15T16:46:13Z",
+    "description": "Deterministic Stripe <-> Postgres/Supabase billing firewall, RLS & Drizzle/Prisma/Python CI gate, SARIF 2.1.0 & fail-closed .mcp.json verifier - mariostosic0806/billing-watchdog",
+    "category": "AI Tools",
+    "source": "https://github.com/mariostosic0806/billing-watchdog",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "047a3e11a9487336f3316c686d2545ff",
+    "title": "Real Madrid news and rumors today, December 15, 2026: Ra\u00fal Asencio, Gerard L\u00f3pez, Deportivo, and more",
+    "slug": "real-madrid-news-and-rumors-today-december-15-2026-ra\u00fal-asencio-gerard-l\u00f3pez-dep",
+    "date": "2026-12-15T16:41:37Z",
+    "description": "Find out all the latest news and rumors surrounding Real Madrid today, December 15, 2026, five days ahead of their game against Deportivo in the 2026-27 LaLiga. \nEverything Real Madrid fans need to know today, December 15, 2026, is here, with the latest updat\u2026",
+    "category": "AI Tools",
+    "source": "https://worldsoccertalk.com/news/real-madrid-news-and-rumors-today-december-15-2026/",
+    "tags": [
+      "worldsoccertalk.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "f98ee23ba0d3946e191d9398902a1e74",
+    "title": "Show HN: Hachimi \u2013 Open-source personal agent on Google Antigravity (agy)",
+    "slug": "show-hn-hachimi--opensource-personal-agent-on-google-antigravity-agy",
+    "date": "2026-12-15T16:39:12Z",
+    "description": "Open-source 24/7 self-hosted personal AI agent powered by Google Antigravity (agy) & Gemini 4, with native iPhone & Mac apps, cloud browser, and encrypted vault. - laijsg1/Hachimi",
+    "category": "AI Tools",
+    "source": "https://github.com/laijsg1/Hachimi",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "4b8dbf88f487b6501a4d676c0429b961",
     "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
     "slug": "fujifilm-issues-warning-as-vibecoded-firmware-goes-viral",
