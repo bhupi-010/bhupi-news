@@ -1,5 +1,44 @@
 [
   {
+    "id": "7b462d04186d79165a8e730c86f873b3",
+    "title": "Show HN: Starling murmuration simulator that follows your local time and weather",
+    "slug": "show-hn-starling-murmuration-simulator-that-follows-your-local-time-and-weather",
+    "date": "2026-12-16T12:26:23Z",
+    "description": "I love watching starling murmurations, but I only have a chance to do so once in 2-3 weeks. So I built a realistic simulator that I can watch any time I want :)The mechanism is built on boids, but with several improvements:- Birds react to a fixed number of n\u2026",
+    "category": "Frontend",
+    "source": "https://murmuration.watch/",
+    "tags": [
+      "murmuration.watch",
+      "frontend"
+    ]
+  },
+  {
+    "id": "b110a2e3905adb07a28dcb240a8fe9aa",
+    "title": "Love Horoscope Today, December 17, 2026: What the stars say about your love life",
+    "slug": "love-horoscope-today-december-17-2026-what-the-stars-say-about-your-love-life",
+    "date": "2026-12-16T12:17:46Z",
+    "description": "Aries can show affection through gestures, while Taurus should listen and seek security. Gemini can offer support with a message or by showing up, and Cancer can build bonds beyond daily tasks. Leo can use humor in disagreements; Virgo should listen rather th\u2026",
+    "category": "AI Tools",
+    "source": "https://timesofindia.indiatimes.com/astrology/horoscope/love-horoscope-today-december-17-2026-what-the-stars-say-about-your-love-life/articleshow/136790423.cms",
+    "tags": [
+      "timesofindia.indiatimes.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "9d81c2d2a0eb9c3a3896cacacdf6a849",
+    "title": "Father gave up business to fulfil son's cricketing dream; Siddharth Joon hits jackpot with Rs 19.75 crore IPL deal",
+    "slug": "father-gave-up-business-to-fulfil-sons-cricketing-dream-siddharth-joon-hits-jack",
+    "date": "2026-12-16T12:10:49Z",
+    "description": "For a youngster who entered the auction with a base price of just Rs 30 lakh, the price tag was nothing short of extraordinary. Siddharth became one of the most expensive uncapped Indian players in IPL history.",
+    "category": "Dev News",
+    "source": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/father-gave-up-business-to-fulfil-sons-cricketing-dream-siddharth-joon-hits-jackpot-with-rs-19-75-crore-ipl-deal/articleshow/136789868.cms",
+    "tags": [
+      "timesofindia.indiatimes.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "30c26f64951b8c0e1a80a94688b35580",
     "title": "awact added to PyPI",
     "slug": "awact-added-to-pypi",
