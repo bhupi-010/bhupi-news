@@ -1,5 +1,44 @@
 [
   {
+    "id": "485906c27ccd8c45a9a6d95b27ce2f4d",
+    "title": "SpamSieve 3.3.3",
+    "slug": "spamsieve-333",
+    "date": "2026-12-16T21:46:11Z",
+    "description": "SpamSieve 3.3.3 is an update of my Mac e-mail spam filter that improves the filtering accuracy and includes lots of little fixes and optimizations. There\u2019s now a Swift SDK to make it easier to develop apps and other tools that integrate with SpamSieve. It\u2019s b\u2026",
+    "category": "AI Tools",
+    "source": "https://mjtsai.com/blog/2026/12/16/spamsieve-3-3-3/",
+    "tags": [
+      "mjtsai.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "8197e4379c957535e35a9dd3f03cda9d",
+    "title": "Duggars React to Former IBLP Leader Bill Gothard's Death: Jill, Jinger and More",
+    "slug": "duggars-react-to-former-iblp-leader-bill-gothards-death-jill-jinger-and-more",
+    "date": "2026-12-16T21:41:57Z",
+    "description": "A handful of Duggar family members have spoken out after the death of Bill Gothard, the former leader of the Institute in Basic Life Principles (IBLP). A spokesperson for the IBLP, which Gothard founded in 1961, confirmed his death in a social media statement\u2026",
+    "category": "Frontend",
+    "source": "https://www.usmagazine.com/celebrity-news/news/duggars-react-to-bill-gothards-death-jill-jinger-and-more/",
+    "tags": [
+      "usmagazine.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "fab88d66c50454b2562b2845e6cacfba",
+    "title": "NYC men hit with federal charges over subway hammer attack and shooting, in wake of stomping attack on Chinese chef that shocked America",
+    "slug": "nyc-men-hit-with-federal-charges-over-subway-hammer-attack-and-shooting-in-wake-",
+    "date": "2026-12-16T21:22:05Z",
+    "description": "Daniel Evans, 35, is accused of smashing two people with a hammer while Alvin Suber is said to have shot someone on a Bronx subway platform.",
+    "category": "AI Tools",
+    "source": "https://www.dailymail.com/news/article-16375163/NYC-federal-charges-subway-hammer-shooting.html",
+    "tags": [
+      "dailymail.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "7b462d04186d79165a8e730c86f873b3",
     "title": "Show HN: Starling murmuration simulator that follows your local time and weather",
     "slug": "show-hn-starling-murmuration-simulator-that-follows-your-local-time-and-weather",
