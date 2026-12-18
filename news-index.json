@@ -1,5 +1,44 @@
 [
   {
+    "id": "770e8715f2372f451d70f6f736304fb1",
+    "title": "Show HN: Kram Relay \u2013 open-source AI agent harness in the browser tab",
+    "slug": "show-hn-kram-relay--opensource-ai-agent-harness-in-the-browser-tab",
+    "date": "2026-12-17T04:14:56Z",
+    "description": "A local harness for working with AI agents in your browser. Switch models mid-chat, follow agent activity and review code changes. - Kram-Org/relay",
+    "category": "AI Tools",
+    "source": "https://github.com/Kram-Org/relay",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "a59819e0984f5015b75ad70eb74d4057",
+    "title": "The Price of a Broken Vow",
+    "slug": "the-price-of-a-broken-vow",
+    "date": "2026-12-17T04:01:00Z",
+    "description": "PLEASE DONATE The reinstatement of Jensen Huang at Nvidia, cheered on by the most powerful men in the world, shows not only what we prioritize but why we are crumbling. Pretending to care about the family while defending adultery is like announcing plans for \u2026",
+    "category": "Dev News",
+    "source": "https://www.lewrockwell.com/2026/12/no_author/the-price-of-a-broken-vow/",
+    "tags": [
+      "lewrockwell.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "241337ee2be15f6404d1aa02ac81b3e2",
+    "title": "Caught in adult crossfire, kids pay with their lives",
+    "slug": "caught-in-adult-crossfire-kids-pay-with-their-lives",
+    "date": "2026-12-17T03:44:00Z",
+    "description": "Delhi: At least 11 children killed and four injured in 2026 adult disputes and vendettas; experts cite revenge, road rage and displaced anger as key triggers.",
+    "category": "Dev News",
+    "source": "https://timesofindia.indiatimes.com/city/delhi/caught-in-adult-crossfire-kids-pay-with-their-lives/articleshow/136808541.cms",
+    "tags": [
+      "timesofindia.indiatimes.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "485906c27ccd8c45a9a6d95b27ce2f4d",
     "title": "SpamSieve 3.3.3",
     "slug": "spamsieve-333",
