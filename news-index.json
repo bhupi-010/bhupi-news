@@ -13,6 +13,45 @@
     ]
   },
   {
+    "id": "cc39ce589efa27b9eb69cbe82d73fff9",
+    "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
+    "slug": "google-replaces-gemini-4-hydrogen-with-helium-after-five-weeks",
+    "date": "2026-12-18T16:42:59Z",
+    "description": "Google says Gemini Helium matches Hydrogen with over 40% fewer output tokens. It drops the \u20184\u2019 and can work under Gemini 4 Neon.",
+    "category": "Dev News",
+    "source": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
+    "tags": [
+      "thenextweb.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "cb6083014c418453262ca2f81c7d87e1",
+    "title": "David Beckham, Ronaldo find their calling on cycling track, power India to Asia Cup gold",
+    "slug": "david-beckham-ronaldo-find-their-calling-on-cycling-track-power-india-to-asia-cu",
+    "date": "2026-12-18T16:41:41Z",
+    "description": "Beckham and Ronaldo Singh helped India C win team sprint gold at Delhi\u2019s Track Asia Cup, ahead of India B, while India A earned bronze. In the Philippines, both riders had collected medals, with Ronaldo taking two golds and two silvers. After family losses, B\u2026",
+    "category": "Dev News",
+    "source": "https://timesofindia.indiatimes.com/sports/more-sports/others/david-beckham-ronaldo-find-their-calling-on-cycling-track-power-india-to-asia-cup-gold/articleshow/136858466.cms",
+    "tags": [
+      "timesofindia.indiatimes.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "20e3d60b47ce824624d8881bf9d15b98",
+    "title": "The Top 10 patronictl Commands Every PostgreSQL DBA Should Know",
+    "slug": "the-top-10-patronictl-commands-every-postgresql-dba-should-know",
+    "date": "2026-12-18T16:19:48Z",
+    "description": "Introduction Patroni is one of the most widely used tools for running highly available PostgreSQL. It runs next to each PostgreSQL instance, keeps the cluster state in a Distributed Configuration Store (DCS) such as etcd, Consul, ZooKeeper or Kubernetes, and \u2026",
+    "category": "AI Tools",
+    "source": "https://www.percona.com/blog/the-top-10-patronictl-commands-every-postgresql-dba-should-know/",
+    "tags": [
+      "percona.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "c8069a924f6c330adb43bcf7f8eb7845",
     "title": "Issue 368: AI policy DEP & PSF Survey 2026",
     "slug": "issue-368-ai-policy-dep--psf-survey-2026",
