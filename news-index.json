@@ -1,5 +1,44 @@
 [
   {
+    "id": "94bb5b0c9c91ded93b430b53802eeeb8",
+    "title": "The 80/20 Token Rule an Anthropic Engineer Swears by",
+    "slug": "the-8020-token-rule-an-anthropic-engineer-swears-by",
+    "date": "2026-12-18T17:42:10Z",
+    "description": "Joseph Smarr, a software engineer who recently joined Anthropic, said he has a go-to approach for using AI coding tools.",
+    "category": "AI Tools",
+    "source": "https://www.businessinsider.com/software-engineers-coding-agents-review-80-20-2026-12",
+    "tags": [
+      "businessinsider.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "c8069a924f6c330adb43bcf7f8eb7845",
+    "title": "Issue 368: AI policy DEP & PSF Survey 2026",
+    "slug": "issue-368-ai-policy-dep--psf-survey-2026",
+    "date": "2026-12-18T11:25:46Z",
+    "description": "News\nHitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!\nThe DSF just passed $400,000 of its $500,000 goal, money that funds three Fellows, the DSF Assistant, its first Executive Director, and grants to more than a dozen events\u2026",
+    "category": "AI Tools",
+    "source": "https://django-news.com/archive/issue-368-ai-policy-dep-psf-survey-2026/",
+    "tags": [
+      "django-news.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "336f07964d625d9aec072b12cca9c546",
+    "title": "Billboard Trees And Plants Pack by Rigonix3D",
+    "slug": "billboard-trees-and-plants-pack-by-rigonix3d",
+    "date": "2026-12-18T11:18:11Z",
+    "description": "70 multi-directional billboard trees & plants across 10 biomes with 6-Dir/4-Dir/LOD prefabs, 4K and 2K atlases as per your need, wind shaders & dynamic lighting for mobile, VR, and low-end games.\u2022 Total Species: 70 (50 Trees + 20 Plants) across 10 shared Biom\u2026",
+    "category": "Dev News",
+    "source": "https://assetstore.unity.com/packages/3d/environments/billboard-trees-and-plants-pack-435808",
+    "tags": [
+      "assetstore.unity.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "5037522a819c807a329d2f00da5dc40f",
     "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
     "slug": "openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
