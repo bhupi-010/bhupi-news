@@ -1,5 +1,44 @@
 [
   {
+    "id": "65b6958b295c4fcb0f71091411a62650",
+    "title": "\u2018The Rainmaker\u2019 Stars React to Season 2 Finale and Set Up for Potential Next Season",
+    "slug": "the-rainmaker-stars-react-to-season-2-finale-and-set-up-for-potential-next-seaso",
+    "date": "2026-12-19T04:00:00Z",
+    "description": "Lana Parrilla, P.J. Byrne and Milo Callaghan discuss their characters\u2019 biggest moments in the jam-packed \u201cRainmaker\u201d Season 2 finale and share what they hope comes next.",
+    "category": "Frontend",
+    "source": "https://www.today.com/popculture/tv/the-rainmaker-season-2-finale-reactions-lana-parilla-milo-callaghan-rcna614109",
+    "tags": [
+      "today.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "4854c493352878ee448534065a163867",
+    "title": "html-snap added to PyPI",
+    "slug": "htmlsnap-added-to-pypi",
+    "date": "2026-12-19T03:46:26Z",
+    "description": "Snapshot tests for web pages, as rendered by the browser, on desktop and mobile",
+    "category": "Dev News",
+    "source": "https://pypi.org/project/html-snap/",
+    "tags": [
+      "pypi.org",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "02bebb31e4a06e3aef62f0d529090ab3",
+    "title": "Binance hack: How the biggest crypto heist unfolded \u2014 the mystery firm, North Korea links behind $6.3 billion theft",
+    "slug": "binance-hack-how-the-biggest-crypto-heist-unfolded--the-mystery-firm-north-korea",
+    "date": "2026-12-19T03:25:43Z",
+    "description": "Binance earlier disclosed that hackers lured a software engineer into downloading malware during a fake job interview conducted by a \u201cfictitious company.\u201d",
+    "category": "Dev News",
+    "source": "https://www.livemint.com/companies/news/binance-hack-how-the-biggest-crypto-heist-unfolded-the-mystery-firm-north-korea-links-behind-6-3-billion-theft-11797650110252.html",
+    "tags": [
+      "livemint.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "878b1fdfebef91c8627f1435b418abf5",
     "title": "Luigi Mangione Sentenced To Life On Hold With UnitedHealthcare",
     "slug": "luigi-mangione-sentenced-to-life-on-hold-with-unitedhealthcare",
