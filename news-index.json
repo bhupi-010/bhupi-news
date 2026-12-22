@@ -1,5 +1,44 @@
 [
   {
+    "id": "e6743cff5f80d3c51ca5ef90c41fa033",
+    "title": "An agentic AI spatial molecular foundation model of the brain",
+    "slug": "an-agentic-ai-spatial-molecular-foundation-model-of-the-brain",
+    "date": "2026-12-21T00:00:00Z",
+    "description": "Generated from several spatial transcriptomics-based atlases, molCCF is a foundation model of spatial gene expression in the mouse brain that can be explored agentically.",
+    "category": "AI Tools",
+    "source": "https://www.nature.com/articles/s41592-026-03322-4",
+    "tags": [
+      "nature.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "7d4de2a1a687ad74379846cff4e60786",
+    "title": "HoloViz: Panel 1.12.0 Release",
+    "slug": "holoviz-panel-1120-release",
+    "date": "2026-12-21T00:00:00Z",
+    "description": "Bookmark pages in a Panel app, keep sessions on one server worker and offer code completions from Python with Panel 1.12.",
+    "category": "Dev News",
+    "source": "https://blog.holoviz.org/posts/panel_release_1.12/",
+    "tags": [
+      "blog.holoviz.org",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "38536af23d0a977e729374333ef7a949",
+    "title": "\u201cSEC Teams Are Overrated\u201d: CFB Fans React to \u201cWild Stat\u201d About SEC Teams\u2019 Record vs. Opponents From Other Power 4 Conferences",
+    "slug": "sec-teams-are-overrated-cfb-fans-react-to-wild-stat-about-sec-teams-record-vs-op",
+    "date": "2026-12-20T23:33:44Z",
+    "description": "The Tennessee Volunteers suffered a 25-24 defeat to the Iowa Hawkeyes on Saturday. Despite trailing 16-7 at halftime, Tennessee rallied to take a five-point lead in the fourth quarter before Iowa scored the winning touchdown late in the game.",
+    "category": "Frontend",
+    "source": "https://collegefootballnetwork.com/sec-teams-are-overrated-cfb-fans-react-to-wild-stat-about-sec-teams-record-vs-opponents-from-other-power-4-conferences/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "4ebfcfb45563a437038f176902ee17b4",
     "title": "Show HN: Supreme Lead \u2013 a starter pack for AI agents",
     "slug": "show-hn-supreme-lead--a-starter-pack-for-ai-agents",
