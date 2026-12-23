@@ -1,5 +1,44 @@
 [
   {
+    "id": "cc4435d2ef4d19c989b730bef276e46b",
+    "title": "jbrowsemsa added to PyPI",
+    "slug": "jbrowsemsa-added-to-pypi",
+    "date": "2026-12-22T22:41:06Z",
+    "description": "Interactive multiple sequence alignment and tree viewer for notebooks, from react-msaview",
+    "category": "Frontend",
+    "source": "https://pypi.org/project/jbrowsemsa/",
+    "tags": [
+      "pypi.org",
+      "frontend"
+    ]
+  },
+  {
+    "id": "84b4af837e6c0a72ab83c427f2c9c1b5",
+    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+    "slug": "us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
+    "date": "2026-12-22T22:36:31Z",
+    "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+    "category": "AI Tools",
+    "source": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
+    "tags": [
+      "aljazeera.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "e3e8745dd8c914c90f12887fd08b46be",
+    "title": "Software Delivery Needs a New Experience Model for the Agentic Era",
+    "slug": "software-delivery-needs-a-new-experience-model-for-the-agentic-era",
+    "date": "2026-12-22T22:22:42Z",
+    "description": "Overnight coding agents make speed a commodity. Engineers, customers and the agents themselves now need a delivery model built around judgment.\nContinue reading...",
+    "category": "Dev News",
+    "source": "https://www.cmswire.com/digital-experience/software-delivery-needs-a-new-experience-model-for-the-agentic-era/",
+    "tags": [
+      "cmswire.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "1bcc9cc63399c53d3d70eca8194dbd9f",
     "title": "Show HN: Gtm_skills \u2013 A 6-agent workflow to launch your Product",
     "slug": "show-hn-gtmskills--a-6agent-workflow-to-launch-your-product",
