@@ -1,5 +1,44 @@
 [
   {
+    "id": "08cff8d126005ea3f3cb6e8400676c2a",
+    "title": "awdk 4.2.10",
+    "slug": "awdk-4210",
+    "date": "2026-12-25T19:55:54Z",
+    "description": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: free local runtime with typed memory, knowledge graph, code graph and ReAct; paid tiers (api.aitherium.com) unlock fleets, channels, reasoning and marketplace packs.",
+    "category": "Frontend",
+    "source": "https://pypi.org/project/awdk/4.2.10/",
+    "tags": [
+      "pypi.org",
+      "frontend"
+    ]
+  },
+  {
+    "id": "96cdbf75983e762c9fa1c7e80cd20f56",
+    "title": "\u201cWhat Do You Want LeBron James to Say?\u201d: Emmanuel Acho Slams Stephen A. Smith For Bold Michael Jordan Take Amid Nike Controversy",
+    "slug": "what-do-you-want-lebron-james-to-say-emmanuel-acho-slams-stephen-a-smith-for-bol",
+    "date": "2026-12-25T19:27:58Z",
+    "description": "In a surprising move, Nike has parted ways with Kevin Durant while another basketball star in the same situation, LeBron James, was left unscathed. Durant and James both invested in a youth league, the Futures Basketball League, that would have competed with \u2026",
+    "category": "Dev News",
+    "source": "https://collegefootballnetwork.com/nba/what-do-you-want-lebron-james-to-say-emmanuel-acho-slams-stephen-a-smith-for-bold-michael-jordan-take-amid-nike-controversy/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "4d2573d09d3e7e7344d3fdbe03960040",
+    "title": "Man United target Roberto Fernandez opens door for move to 'spectacular' Premier League - as Red Devils eye attacking reinforcements next month",
+    "slug": "man-united-target-roberto-fernandez-opens-door-for-move-to-spectacular-premier-l",
+    "date": "2026-12-25T19:08:49Z",
+    "description": "United are desperate for reinforcements as they attempt to avoid relegation, with Mauricio Pochettino's side bottom of the table on Christmas Day.",
+    "category": "Dev News",
+    "source": "https://www.dailymail.com/sport/football/article-16394203/Man-United-target-Roberto-Fernandez-opens-door-spectacular-Premier-League-Red-Devils-eye-attacking-reinforcements-month.html",
+    "tags": [
+      "dailymail.com",
+      "dev-news"
+    ]
+  },
+  {
     "id": "3070a4042c7dc3e4d6d01de77efc7627",
     "title": "A Step-by-Step Guide on WTF to Say When Someone Gifts You AI Art",
     "slug": "a-stepbystep-guide-on-wtf-to-say-when-someone-gifts-you-ai-art",
