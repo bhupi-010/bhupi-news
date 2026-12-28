@@ -1,5 +1,44 @@
 [
   {
+    "id": "4265e40f2a15b472d32f602fe3e39fdb",
+    "title": "\u2018Pretty Wild Situation,\u2019 \u2018He\u2019s Basically a Mascot\u2019 \u2014 NFL Fans React as WR Brandon Aiyuk Misses 5th Straight Game Since Landing With Commanders",
+    "slug": "pretty-wild-situation-hes-basically-a-mascot--nfl-fans-react-as-wr-brandon-aiyuk",
+    "date": "2026-12-27T05:07:33Z",
+    "description": "Brandon Aiyuk has a contract and his old No. 11 in Washington, but the Commanders wide receiver still does not have a game to show for either one after missing his fifth straight on Saturday against the Minnesota Vikings.",
+    "category": "Frontend",
+    "source": "https://www.profootballnetwork.com/brandon-aiyuk-commanders-debut-fans-react-122626/",
+    "tags": [
+      "profootballnetwork.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "44b751e9204e757b087b7ed3dbe95932",
+    "title": "\u2018Unbelievable,\u2019 \u2018He Saw Those Podcast Takes\u2019 \u2014 Bill Simmons, NBA Fans React As Cooper Flagg\u2019s 41-Point Double-Double Powers Mavericks Past Suns",
+    "slug": "unbelievable-he-saw-those-podcast-takes--bill-simmons-nba-fans-react-as-cooper-f",
+    "date": "2026-12-27T05:05:16Z",
+    "description": "Cooper Flagg dragged the Dallas Mavericks back from a double-digit deficit on Saturday, erupting for 41 points and 15 assists in a 117-109 home win over the Phoenix Suns. No younger player in NBA history has hit those marks in a single game, and the performan\u2026",
+    "category": "Frontend",
+    "source": "https://www.profootballnetwork.com/nba/cooper-flagg-41-points-mavericks-suns-bill-simmons-fans-react/",
+    "tags": [
+      "profootballnetwork.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "053ac6c95868422cd3331348b7e21d7b",
+    "title": "Show HN: Reverhost, mini hosting platform your coding agent can deploy to",
+    "slug": "show-hn-reverhost-mini-hosting-platform-your-coding-agent-can-deploy-to",
+    "date": "2026-12-27T04:39:41Z",
+    "description": "Free hosting for apps in any language, built from a Dockerfile, with managed Postgres, S3 compatible storage and custom domains, operated through the rever CLI by AI coding agents.",
+    "category": "AI Tools",
+    "source": "https://reverhost.com/",
+    "tags": [
+      "reverhost.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "77c22acf36597c786977f9a65d56a015",
     "title": "Nike Unisex React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black) $55.50 + Free S&H",
     "slug": "nike-unisex-react-hyperset-volleyball-shoes-white-gum-light-brown-black-5550--fr",
