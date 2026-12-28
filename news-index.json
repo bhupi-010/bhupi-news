@@ -1,5 +1,44 @@
 [
   {
+    "id": "2441a8f1353382bbca4624c75dffd9d9",
+    "title": "Influencers Learn the Hard Way: People Pay for Value",
+    "slug": "influencers-learn-the-hard-way-people-pay-for-value",
+    "date": "2026-12-27T15:30:00Z",
+    "description": "People pay for real value, not endless sales pitches. [Image via Gemini]\n\nHas the shine finally come off the rose in influencer land? If\u00a0The Cut's article \"Confessions of the Broke-Influencer Class\"\u00a0is any indicator, that time has definitely come to pass, as \u2026",
+    "category": "Dev News",
+    "source": "https://blog.louisgray.com/2026/12/influencer-value-gap.html",
+    "tags": [
+      "blog.louisgray.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "091fe42e4673be46c4145a09e2869722",
+    "title": "Show HN: Kumo Domain recon \u2013 Web recon Tool, 33 modules, no API key needed",
+    "slug": "show-hn-kumo-domain-recon--web-recon-tool-33-modules-no-api-key-needed",
+    "date": "2026-12-27T15:15:18Z",
+    "description": "Kumo \u8718\u86db is a domain OSINT &amp; web security reconnaissance framework. Drop a domain,  get everything back in real time across 33 parallel modules: DNS, open ports, leaked credentials, infostealer ...",
+    "category": "AI Tools",
+    "source": "https://github.com/karim852/KUMO-Domain-Recon-Tool",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "72da3abbf71b7aff698a082742f6857f",
+    "title": "Nets' Trey Murphy III, Pels' Michael Porter Jr. react to trade fallout",
+    "slug": "nets-trey-murphy-iii-pels-michael-porter-jr-react-to-trade-fallout",
+    "date": "2026-12-27T15:01:33Z",
+    "description": "Brooklyn Nets forward Trey Murphy III and New Orleans forward Michael Porter Jr. recounted their respective experiences following the Dec. 11 trade.",
+    "category": "Frontend",
+    "source": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/27/nets-trey-murphy-iii-pels-michael-porter-jr-react-to-trade-fallout/93386577007/",
+    "tags": [
+      "netswire.usatoday.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "4265e40f2a15b472d32f602fe3e39fdb",
     "title": "\u2018Pretty Wild Situation,\u2019 \u2018He\u2019s Basically a Mascot\u2019 \u2014 NFL Fans React as WR Brandon Aiyuk Misses 5th Straight Game Since Landing With Commanders",
     "slug": "pretty-wild-situation-hes-basically-a-mascot--nfl-fans-react-as-wr-brandon-aiyuk",
