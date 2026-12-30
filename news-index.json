@@ -1,5 +1,44 @@
 [
   {
+    "id": "e36b4ca4844448fd9104a6977dfb4381",
+    "title": "Montana hunter mauled by grizzly bear made it home for Christmas and isn't giving up hunting",
+    "slug": "montana-hunter-mauled-by-grizzly-bear-made-it-home-for-christmas-and-isnt-giving",
+    "date": "2026-12-29T23:12:20Z",
+    "description": "Dawson Hoaglin, the Montana State University student mauled by a grizzly while elk hunting near Gardiner, asked for bear spray for Christmas.",
+    "category": "Dev News",
+    "source": "https://www.foxnews.com/outkick-sports/montana-hunter-mauled-grizzly-bear-made-home-christmas-isnt-giving-up-hunting",
+    "tags": [
+      "foxnews.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "281db34c091ccddfbb01d1843d3c00fc",
+    "title": "specledger added to PyPI",
+    "slug": "specledger-added-to-pypi",
+    "date": "2026-12-29T22:25:10Z",
+    "description": "Anti-specification-satisficing and semi-formal proof ledger harness for AI coding agents.",
+    "category": "AI Tools",
+    "source": "https://pypi.org/project/specledger/",
+    "tags": [
+      "pypi.org",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "c59a9e799f5b2faefd350bb60b62866e",
+    "title": "Maritimers react to U.S. strikes on Cuba",
+    "slug": "maritimers-react-to-us-strikes-on-cuba",
+    "date": "2026-12-29T22:13:27Z",
+    "description": "The U.S. strikes on a Cuban military base have drawn widespread condemnation, but some with roots in the country are celebrating the move.",
+    "category": "Frontend",
+    "source": "https://www.cbc.ca/news/canada/nova-scotia/maritimers-u-s-strikes-cuba-9.7476716",
+    "tags": [
+      "cbc.ca",
+      "frontend"
+    ]
+  },
+  {
     "id": "203f50a5cfd0f24db9ab39e25f2de74c",
     "title": "'Reel' Sam Altman invites OpenAI employees to a screening of 'Artificial'; Andrew Garfield, who plays the OpenAI CEO in the film, says: We have some questions to...",
     "slug": "reel-sam-altman-invites-openai-employees-to-a-screening-of-artificial-andrew-gar",
