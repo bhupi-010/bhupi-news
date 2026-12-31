@@ -1,5 +1,44 @@
 [
   {
+    "id": "93cc5a17fe83eaa267af2174b0551f5f",
+    "title": "Show HN: Turn normal English into instructions for AI code-writing software",
+    "slug": "show-hn-turn-normal-english-into-instructions-for-ai-codewriting-software",
+    "date": "2026-12-30T05:11:49Z",
+    "description": "The issue around needing technical terms when talking to coders.\n143 languages and 9 different skill sets.\nSupport for plain English and Hinglish.\nUses markdown based architecture with no extra servers or API keys.\nWorks with Claude Code, Codex, Cursor and Op\u2026",
+    "category": "AI Tools",
+    "source": "https://github.com/OpenComets/velocity-skills",
+    "tags": [
+      "github.com",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "a0c951a10b37b101a0d972355fe2e1bb",
+    "title": "Is blue background good for goldfish?",
+    "slug": "is-blue-background-good-for-goldfish",
+    "date": "2026-12-30T04:52:24Z",
+    "description": "Is Blue Background Good for Goldfish? The impact of background color on goldfish health and well-being is nuanced. While a blue background isn\u2019t inherently harmful, its suitability depends on various factors. Consider other options alongside a blue background\u2026",
+    "category": "Dev News",
+    "source": "https://www.lifesciencesworld.com/is-blue-background-good-for-goldfish/",
+    "tags": [
+      "lifesciencesworld.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "139affc23877c15b6c4508f4bebe9d89",
+    "title": "Tensions Flair Between Oregon Ducks, Houston Cougars in Alamo Bowl",
+    "slug": "tensions-flair-between-oregon-ducks-houston-cougars-in-alamo-bowl",
+    "date": "2026-12-30T04:40:48Z",
+    "description": "Things took a turn at the end of the first half between the Oregon Ducks and Houston Cougars with a late scuffle.",
+    "category": "AI Tools",
+    "source": "https://www.si.com/college/oregon/football/oregon-ducks-tensions-flair-houston-cougars-alamo-bowl",
+    "tags": [
+      "si.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "e36b4ca4844448fd9104a6977dfb4381",
     "title": "Montana hunter mauled by grizzly bear made it home for Christmas and isn't giving up hunting",
     "slug": "montana-hunter-mauled-by-grizzly-bear-made-it-home-for-christmas-and-isnt-giving",
