@@ -1,5 +1,44 @@
 [
   {
+    "id": "99a86e38614c3ad47a86b0f8a8094ccc",
+    "title": "Next.js: fast on paper, slow in the field",
+    "slug": "nextjs-fast-on-paper-slow-in-the-field",
+    "date": "2026-12-31T23:15:42Z",
+    "description": "Only 35% of Next.js sites have good Core Web Vitals. For comparison, 53% of all sites do. If you look at the top 100k sites only, the gap is 24% against 42%. That number surprised me enough to dig into it. Next.js ships with an impressive list of performance \u2026",
+    "category": "Frontend",
+    "source": "https://calendar.perfplanet.com/2026/next-js-fast-on-paper-slow-in-the-field/",
+    "tags": [
+      "calendar.perfplanet.com",
+      "frontend"
+    ]
+  },
+  {
+    "id": "e1edd088077bf6289326b9b6e5a4eb8b",
+    "title": "NFL predictions: can the Ravens keep up with the Bengals on New Year\u2019s Eve?",
+    "slug": "nfl-predictions-can-the-ravens-keep-up-with-the-bengals-on-new-years-eve",
+    "date": "2026-12-31T23:00:00Z",
+    "description": "Check out Baltimore Beatdown\u2019s predictions for the Ravens\u2019 New Year\u2019s Eve matchup with the Bengals!",
+    "category": "Dev News",
+    "source": "https://www.baltimorebeatdown.com/baltimore-ravens-odds/89262/ravens-vs-bengals-predictions-week-17-picks",
+    "tags": [
+      "baltimorebeatdown.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "7f2aa35bcb48b98ef06558bcc9633ac2",
+    "title": "Chiefs-Chargers Week 17 game and score predictions from Arrowhead Pride",
+    "slug": "chiefschargers-week-17-game-and-score-predictions-from-arrowhead-pride",
+    "date": "2026-12-31T23:00:00Z",
+    "description": "Putting our predictions on the record before Kansas City\u2019s Saturday Night contest against the Los Angeles Chargers.",
+    "category": "AI Tools",
+    "source": "https://www.arrowheadpride.com/kansas-city-chiefs-odds/220794/chiefs-vs-chargers-predictions-week-17-picks",
+    "tags": [
+      "arrowheadpride.com",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "5abc3f8abc36b8b8810d11916e23e5ec",
     "title": "spurolabe added to PyPI",
     "slug": "spurolabe-added-to-pypi",
