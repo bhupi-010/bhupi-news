@@ -1,5 +1,44 @@
 [
   {
+    "id": "19246ede47ee630bd2af3f8f6910fe09",
+    "title": "pacing-law added to PyPI",
+    "slug": "pacinglaw-added-to-pypi",
+    "date": "2027-01-01T05:13:46Z",
+    "description": "Decide which steps of an AI agent to check when you can afford only a few checks and an attacker may wait you out.",
+    "category": "AI Tools",
+    "source": "https://pypi.org/project/pacing-law/",
+    "tags": [
+      "pypi.org",
+      "ai-tools"
+    ]
+  },
+  {
+    "id": "403632cc9af055822a4137381721b552",
+    "title": "Storyteller: Special Edition Officially Launches on January 20",
+    "slug": "storyteller-special-edition-officially-launches-on-january-20",
+    "date": "2027-01-01T04:42:09Z",
+    "description": "Annapurna Interactive and developer Daniel Benmergui have confirmed that Storyteller: Special Edition will be released on January 20, 2027. This version of the game includes all of the content from the original, plus everything from the updates and DLC releas\u2026",
+    "category": "Dev News",
+    "source": "https://bleedingcool.com/games/storyteller-special-edition-officially-launches-on-january-20/",
+    "tags": [
+      "bleedingcool.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "1db57f452d77747b2888ca7092e90f76",
+    "title": "Tyrese Gibson Says James Franco Threw Real Punches in Boxing Movie 'Annapolis,' Then Explains How Feud Ended",
+    "slug": "tyrese-gibson-says-james-franco-threw-real-punches-in-boxing-movie-annapolis-the",
+    "date": "2027-01-01T04:41:53Z",
+    "description": "Tyrese Gibson has revisited his long-running dispute with James Franco over allegedly overly forceful punches during filming of the 2006 boxing drama 'Annapolis'.",
+    "category": "AI Tools",
+    "source": "https://www.ibtimes.com.au/tyrese-gibson-james-franco-annapolis-punches-1882603",
+    "tags": [
+      "ibtimes.com.au",
+      "ai-tools"
+    ]
+  },
+  {
     "id": "99a86e38614c3ad47a86b0f8a8094ccc",
     "title": "Next.js: fast on paper, slow in the field",
     "slug": "nextjs-fast-on-paper-slow-in-the-field",
