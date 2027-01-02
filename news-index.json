@@ -1,5 +1,44 @@
 [
   {
+    "id": "f6815697f936c5b99d322335accdff20",
+    "title": "Chiefs News: Happy New Year, Chiefs Kingdom!",
+    "slug": "chiefs-news-happy-new-year-chiefs-kingdom",
+    "date": "2027-01-01T13:00:00Z",
+    "description": "The latest Chiefs news, brought fresh to you every morning!",
+    "category": "Dev News",
+    "source": "https://www.arrowheadpride.com/kansas-city-chiefs-news/221092/chiefs-news-happy-new-year-chiefs-kingdom",
+    "tags": [
+      "arrowheadpride.com",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "880a3228f1b57aa07dfaf15ab89891ae",
+    "title": "dbtv added to PyPI",
+    "slug": "dbtv-added-to-pypi",
+    "date": "2027-01-01T12:38:05Z",
+    "description": "A portable dbt catalog and interactive column lineage viewer",
+    "category": "Dev News",
+    "source": "https://pypi.org/project/dbtv/",
+    "tags": [
+      "pypi.org",
+      "dev-news"
+    ]
+  },
+  {
+    "id": "30f6f40259fe5f4ca970249add77eea7",
+    "title": "\u201cLeave Him Alone\u201d; \u201cMy Antisocial King\u201d \u2013 Fans React as Munetaka Murakami Reveals Introverted Nature of Kazuma Okamoto",
+    "slug": "leave-him-alone-my-antisocial-king--fans-react-as-munetaka-murakami-reveals-intr",
+    "date": "2027-01-01T12:36:55Z",
+    "description": "Chicago White Sox infielder Munetaka Murakami shared an amusing insight about his former teammate and Toronto Blue Jays player Kazuma Okamoto. While Murakami signed a two-year, $34 million deal with the White Sox in December 2025, Okamoto joined the majors on\u2026",
+    "category": "Frontend",
+    "source": "https://collegefootballnetwork.com/baseball/leave-him-alone-my-antisocial-king-fans-react-as-munetaka-murakami-reveals-introverted-nature-of-kazuma-okamoto/",
+    "tags": [
+      "collegefootballnetwork.com",
+      "frontend"
+    ]
+  },
+  {
     "id": "19246ede47ee630bd2af3f8f6910fe09",
     "title": "pacing-law added to PyPI",
     "slug": "pacinglaw-added-to-pypi",
